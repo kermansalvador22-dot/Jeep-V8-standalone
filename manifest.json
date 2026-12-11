@@ -1,0 +1,18 @@
+{
+  "name": "Jeep 5.2 V8 Mazo Standalone",
+  "short_name": "Jeep 5.2 Mazo",
+  "description": "Guía de cableado standalone, esquemas y lista de compra para Jeep 5.2 V8 ECU 1993 y caja 46RH",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
